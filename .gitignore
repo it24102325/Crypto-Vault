@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+venv/
+.env
+
+# RSA keys (never commit private keys!)
+*_private.pem
+*.enc
+*.dec
